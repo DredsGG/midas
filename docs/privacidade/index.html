@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midas · Política de privacidade</title>
+<meta name="description" content="Política de privacidade da extensão Midas: nada sai do seu navegador.">
+<style>
+  :root { --bg: #131f24; --card: #1b2b33; --line: #37464f; --text: #f1f7fb; --muted: #a9bcc5; --gold: #ffc800; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f7f9fa; --card: #ffffff; --line: #dce3e7; --text: #1c2b33; --muted: #56676f; --gold: #a86c00; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 8px; }
+  .k { font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+  h1 { font-size: 32px; line-height: 1.15; margin: 0 0 8px; }
+  nav a { color: var(--gold); font-weight: 600; margin-right: 16px; }
+  section { padding-top: 24px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 32px; }
+  h2 { font-size: 22px; margin: 0 0 4px; }
+  h3 { font-size: 16px; margin: 24px 0 4px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); font-size: 14px; }
+  ul { padding-left: 20px; }
+  code { font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  a { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="k">Midas</p>
+    <h1>Política de privacidade<br><span lang="en">Privacy policy</span></h1>
+    <p class="muted">Vale a partir de 27 de novembro de 2026 · Effective November 27, 2026</p>
+    <nav><a href="#pt">Português</a><a href="#en" lang="en">English</a></nav>
+  </header>
+
+  <section id="pt">
+    <h2>Português</h2>
+    <p><strong>Resumo: nada sai do seu navegador.</strong> O Midas não tem servidor, conta, análise de uso nem anúncio. O desenvolvedor não recebe nenhum dado seu.</p>
+
+    <h3>O que a extensão usa e para quê</h3>
+    <ul>
+      <li><strong>Conteúdo do site:</strong> o texto do exercício na tela e o seu caminho de estudo no duolingo.com, para responder as lições e saber quais nós faltam.</li>
+      <li><strong>Sessão de login:</strong> o Midas usa a sessão que você já abriu no duolingo.com (o cookie <code>jwt_token</code>) só nos pedidos ao próprio duolingo.com, como a página faz. Ele não guarda, não registra e não envia essa sessão a nenhum outro lugar.</li>
+    </ul>
+
+    <h3>O que fica guardado no seu aparelho</h3>
+    <p>Ajustes (velocidade, atraso, idioma, tema), o estado e o progresso do grind e um log curto do que a extensão fez ficam no armazenamento local do navegador (<code>chrome.storage.local</code> e o armazenamento da página). Nada disso é sincronizado ou enviado. O número da sua conta é trocado por <code>/users/…</code> no log. Remover a extensão apaga o armazenamento dela; o pouco que fica no armazenamento da página (posição do painel, idioma, contadores do grind) sai quando você limpa os dados do site duolingo.com no navegador.</p>
+
+    <h3>Com quem a extensão fala</h3>
+    <p>Só com <code>www.duolingo.com</code>. Quando o site parece fora do ar, o Midas faz um pedido sem cookie ao <code>robots.txt</code> do próprio site para saber se ele voltou.</p>
+
+    <h3>Relatar bug</h3>
+    <p>O botão “Relatar bug” monta um texto com a versão, o navegador, o estado do grind e o fim do log, sem usuário, e-mail, token ou cookie, e abre uma página de Issue no GitHub já preenchida. A extensão não envia nada: só vai se você mesmo clicar em enviar no GitHub, com a sua conta de lá. “Copiar relatório” só copia o texto.</p>
+
+    <h3>Apoiar</h3>
+    <p>O quadro “Apoiar ♥” mostra um código Pix e um link para o GitHub Sponsors. A extensão não lê nem guarda dado de pagamento; qualquer pagamento acontece fora dela, no seu banco ou no GitHub.</p>
+
+    <h3>Venda e compartilhamento</h3>
+    <p>Nenhum dado é vendido, transferido ou usado para outra finalidade que não seja fazer o Midas funcionar no seu navegador.</p>
+
+    <h3>Mudanças e contato</h3>
+    <p>Se esta política mudar, a data no topo muda junto, e mudança no uso de dados entra nas novidades da versão. Dúvidas: <a href="https://github.com/DredsGG/midas/issues">github.com/DredsGG/midas/issues</a>.</p>
+
+    <p class="muted">Extensão não oficial, sem vínculo com a Duolingo, Inc. Duolingo é marca da Duolingo, Inc.</p>
+  </section>
+
+  <section id="en" lang="en">
+    <h2>English</h2>
+    <p><strong>Summary: nothing leaves your browser.</strong> Midas has no server, no account, no analytics and no ads. The developer receives none of your data.</p>
+
+    <h3>What the extension uses and why</h3>
+    <ul>
+      <li><strong>Website content:</strong> the text of the exercise on screen and your learning path on duolingo.com, to answer lessons and know which nodes are left.</li>
+      <li><strong>Login session:</strong> Midas uses the session you already opened on duolingo.com (the <code>jwt_token</code> cookie) only in requests to duolingo.com itself, the same way the page does. It does not store, log or send that session anywhere else.</li>
+    </ul>
+
+    <h3>What is stored on your device</h3>
+    <p>Settings (speed, delay, language, theme), the grind state and progress, and a short log of what the extension did are kept in the browser's local storage (<code>chrome.storage.local</code> and the page's storage). None of it is synced or sent. Your account number is replaced with <code>/users/…</code> in the log. Removing the extension deletes its storage; the little kept in the page’s storage (panel position, language, grind counters) goes away when you clear the site data for duolingo.com in your browser.</p>
+
+    <h3>Who the extension talks to</h3>
+    <p>Only <code>www.duolingo.com</code>. When the site seems to be down, Midas sends a cookie-less request to the site's own <code>robots.txt</code> to see whether it is back.</p>
+
+    <h3>Report a bug</h3>
+    <p>The “Report a bug” button builds a text with the version, browser, grind state and the end of the log, with no user, e-mail, token or cookie, and opens a prefilled GitHub issue page. The extension sends nothing: the report only goes out if you click submit on GitHub, with your own GitHub account. “Copy report” only copies the text.</p>
+
+    <h3>Support</h3>
+    <p>The “Support ♥” card shows a Pix code and a link to GitHub Sponsors. The extension does not read or store payment data; any payment happens outside it, at your bank or on GitHub.</p>
+
+    <h3>Selling and sharing</h3>
+    <p>No data is sold, transferred or used for any purpose other than making Midas work in your browser.</p>
+
+    <h3>Changes and contact</h3>
+    <p>If this policy changes, the date at the top changes too, and any change in data use goes into that version’s “What’s new”. Questions: <a href="https://github.com/DredsGG/midas/issues">github.com/DredsGG/midas/issues</a>.</p>
+
+    <p class="muted">Unofficial extension, not affiliated with Duolingo, Inc. Duolingo is a trademark of Duolingo, Inc.</p>
+  </section>
+</main>
+</body>
+</html>
