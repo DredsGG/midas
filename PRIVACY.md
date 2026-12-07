@@ -25,7 +25,7 @@ O botão "Relatar bug" monta um texto com a versão, o navegador, o estado do gr
 O quadro "Apoiar ♥" mostra um código Pix e um link para o GitHub Sponsors. A extensão não lê nem guarda dado de pagamento; qualquer pagamento acontece fora dela, no seu banco ou no GitHub.
 
 ### Venda e compartilhamento
-Nenhum dado é vendido, transferido ou usado para outra finalidade que não seja fazer o Midas funcionar no seu navegador.
+Nenhum dado é vendido, transferido ou usado para outra finalidade que não seja fazer o Midas funcionar no seu navegador. O uso das informações recebidas pelo Midas segue a Política de Dados do Usuário da Chrome Web Store, incluindo os requisitos de Uso Limitado (Limited Use).
 
 ### Mudanças e contato
 Se esta política mudar, a data no topo muda junto, e mudança no uso de dados entra nas novidades da versão. Dúvidas: [github.com/DredsGG/midas/issues](https://github.com/DredsGG/midas/issues).
@@ -53,7 +53,7 @@ The "Report a bug" button builds a text with the version, browser, grind state a
 The "Support ♥" card shows a Pix code and a link to GitHub Sponsors. The extension does not read or store payment data; any payment happens outside it, at your bank or on GitHub.
 
 ### Selling and sharing
-No data is sold, transferred or used for any purpose other than making Midas work in your browser.
+No data is sold, transferred or used for any purpose other than making Midas work in your browser. The use of information received by Midas adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.
 
 ### Changes and contact
 If this policy changes, the date at the top changes too, and any change in data use goes into that version's "What's new". Questions: [github.com/DredsGG/midas/issues](https://github.com/DredsGG/midas/issues).
