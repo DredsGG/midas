@@ -59,19 +59,12 @@ A Chrome extension (Manifest V3) that solves Duolingo lessons and stories and ru
 
 ## Install
 
-Works on **Chrome, Edge, Brave, Opera GX** and **Firefox 140+** (one package for all of them).
-
-**Chrome, Edge, Brave, Opera GX**
+Works on **Chrome, Edge, Brave and Opera GX** (Chromium browsers).
 
 1. Download **midas-vX.Y.Z.zip** from the [latest release](https://github.com/DredsGG/midas/releases/latest) and extract it to a folder you'll keep (e.g. `Documents\Midas`). Don't move or delete it later: the browser loads the extension from it.
 2. Open **`COMO-INSTALAR.html`** in that folder for the illustrated guide (Portuguese, English, Spanish), or:
 3. Open the extensions page (`chrome://extensions`, `edge://extensions`, `brave://extensions` or `opera://extensions`), turn on **Developer mode**, click **Load unpacked** and pick the folder that has `manifest.json`. From a clone of this repo, load the `extension/` folder.
 4. Open (or reload) duolingo.com.
-
-**Firefox 140+**
-
-- When a release has **midas-vX.Y.Z.xpi** (signed by Mozilla for self-distribution), click it and confirm; it updates itself through [`firefox/updates.json`](firefox/updates.json).
-- Without an `.xpi` yet: `about:debugging` → *This Firefox* → *Load Temporary Add-on* → pick `manifest.json` in the unzipped folder (it's removed when Firefox closes).
 
 Keep Duolingo in its **own visible window** while grinding: Chrome throttles timers in background tabs and the grind slows down a lot. If Chrome's **Energy Saver** is on (Settings → Performance), it can freeze a background Duolingo tab; Midas reloads it and carries on, but turning Energy Saver off avoids the interruptions.
 
